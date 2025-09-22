@@ -1,0 +1,12 @@
+export const ESTADO_REGIAO_MAP = {
+  // Norte
+  '11': 'Norte', '12': 'Norte', '13': 'Norte', '14': 'Norte', '15': 'Norte', '16': 'Norte', '17': 'Norte',
+  // Nordeste
+  '21': 'Nordeste', '22': 'Nordeste', '23': 'Nordeste', '24': 'Nordeste', '25': 'Nordeste', '26': 'Nordeste', '27': 'Nordeste', '28': 'Nordeste', '29': 'Nordeste',
+  // Sudeste
+  '31': 'Sudeste', '32': 'Sudeste', '33': 'Sudeste', '35': 'Sudeste',
+  // Sul
+  '41': 'Sul', '42': 'Sul', '43': 'Sul',
+  // Centro-Oeste
+  '50': 'Centro-Oeste', '51': 'Centro-Oeste', '52': 'Centro-Oeste', '53': 'Centro-Oeste',
+};

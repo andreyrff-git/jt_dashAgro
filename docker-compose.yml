@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  # Serviço do Backend (NestJS)
+  backend:
+    build:
+      context: ./agro-dashboard-api 
+    container_name: agro_api
+    env_file:
+      - ./agro-dashboard-api/.env   
+    ports:
+      - "3000:3000"                
+    networks:
+      - agro-network
+
+  # Serviço do Frontend (React + Nginx)
+  frontend:
+    build:
+      context: ./agro-dashboard-ui
+    container_name: agro_ui
+    ports:
+      - "5173:80"                  
+    depends_on:
+      - backend
+    links:
+      - backend      
+    networks:
+      - agro-network
+
+# Define a rede que os contêineres usarão para se comunicar
+networks:
+  agro-network:
+    driver: bridge
